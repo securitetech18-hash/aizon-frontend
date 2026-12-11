@@ -1,0 +1,222 @@
+.pharmacies-section {
+  padding: 55px 7%;
+  background: #f7f9f8;
+}
+
+/* TITRE DE LA SECTION */
+.pharmacies-section .pharmacies-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.pharmacies-section .section-subtitle {
+  color: #0f7b5f;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.pharmacies-section .pharmacies-heading h2 {
+  color: #202b27;
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.pharmacies-section .section-description {
+  color: #78847d;
+  font-size: 14px;
+}
+
+.pharmacies-section .all-pharmacies {
+  color: #0f7b5f;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* GRILLE DES CARTES */
+.pharmacies-section .pharmacies-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+  grid-auto-rows: 450px;
+}
+
+/* CARTE */
+.pharmacies-section .pharmacy-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+  min-height: 0;
+  background: #ffffff;
+  border: 1px solid #e9eeeb;
+  border-radius: 18px;
+  overflow: hidden;
+  
+}
+
+/* HEADER : IMAGE */
+.pharmacies-section .pharmacy-header {
+  width: 100%;
+  height: 220px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: #e2f1eb;
+}
+
+.pharmacies-section .pharmacy-header img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* BODY : INFORMATIONS */
+.pharmacies-section .pharmacy-body {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  flex: 1;
+}
+
+.pharmacies-section .status-open,
+.pharmacies-section .status-closed {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 6px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 13px;
+  border-radius: 999px;
+}
+
+.pharmacies-section .status-open {
+  color: #08734f;
+  background: #e6f5ed;
+}
+
+.pharmacies-section .status-closed {
+  color: #a64a42;
+  background: #fbecea;
+}
+
+.pharmacies-section .pharmacy-body h3 {
+  color: #202b27;
+  font-size: 18px;
+  line-height: 1.35;
+  min-height: 49px;
+  margin-bottom: 10px;
+}
+
+.pharmacies-section .pharmacy-address {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  color: #78847d;
+  font-size: 13px;
+  line-height: 1.4;
+  min-height: 19px;
+}
+
+.pharmacies-section .pharmacy-address svg {
+  flex: 0 0 16px;
+  margin-top: 1px;
+}
+
+/* FOOTER : DISTANCE ET BOUTON */
+.pharmacies-section .pharmacy-footer {
+  display: flex;
+  flex: 0 0 68px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 15px 20px;
+  border-top: 1px solid #edf1ee;
+}
+
+.pharmacies-section .pharmacy-distance {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #78847d;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.pharmacies-section .pharmacy-footer button {
+  min-height: 40px;
+  padding: 0 13px;
+  border: none;
+  background: #0f7b5f;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  border-radius: 10px;
+}
+.pharmacie-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  background: #0f7b5f;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.pharmacie-button:hover {
+  background: #0b624c;
+  color: #ffffff;
+}
+/* TABLETTE */
+@media (max-width: 900px) {
+  .pharmacies-section .pharmacies-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .pharmacies-section {
+    padding: 40px 5%;
+  }
+
+  .pharmacies-section .pharmacies-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .pharmacies-section .pharmacies-heading h2 {
+    font-size: 25px;
+  }
+
+  .pharmacies-section .pharmacies-grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 430px;
+    gap: 18px;
+  }
+
+  .pharmacies-section .pharmacy-header {
+    height: 200px;
+  }
+
+  .pharmacies-section .pharmacy-body {
+    padding: 18px;
+  }
+
+  .pharmacies-section .pharmacy-footer {
+    padding: 14px 18px;
+  }
+}

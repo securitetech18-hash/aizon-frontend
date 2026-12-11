@@ -1,0 +1,206 @@
+/* PAGE DE CONNEXION */
+.connexion-page {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #edf5f1;
+  font-family: "DM Sans", sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  z-index: 999;
+}
+
+/* SECTION FORMULAIRE */
+.connexion-form-section {
+  width: 100%;
+  display: grid;
+  place-items: center;
+}
+
+/* CARTE */
+.connexion-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 30px 38px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-sizing: border-box;
+  margin: auto;
+}
+
+/* LOGO */
+.connexion-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #0f7b5f;
+  font-size: 30px;
+  font-weight: 800;
+  text-decoration: none;
+  margin-bottom: 22px;
+}
+
+.logo-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f7b5f;
+  color: white;
+  border-radius: 11px;
+  font-size: 30px;
+}
+
+/* TITRES */
+.connexion-card h1 {
+  text-align: center;
+  color: #202b27;
+  font-size: 27px;
+  margin: 0 0 8px;
+}
+
+.connexion-description {
+  text-align: center;
+  color: #78847d;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* FORMULAIRE */
+.connexion-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.connexion-form label {
+  color: #202b27;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* CHAMPS */
+.connexion-input {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  border: 1px solid #dce3df;
+  border-radius: 10px;
+  color: #78847d;
+  margin-bottom: 17px;
+  box-sizing: border-box;
+}
+
+.connexion-input:focus-within {
+  border-color: #0f7b5f;
+}
+
+.connexion-input input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #202b27;
+}
+
+/* AFFICHER MOT DE PASSE */
+.password-toggle {
+  border: none;
+  background: transparent;
+  color: #78847d;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+/* BOUTON CONNEXION */
+.connexion-button {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #0f7b5f;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.connexion-button:hover {
+  background: #0b624c;
+}
+
+/* SÉPARATEUR */
+.connexion-separator {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #78847d;
+  margin: 18px 0;
+}
+
+.connexion-separator span {
+  height: 1px;
+  flex: 1;
+  background: #dce3df;
+}
+
+/* INSCRIPTION */
+.inscription-link {
+  text-align: center;
+  color: #78847d;
+  font-size: 14px;
+  margin: 0;
+}
+
+.inscription-link a,
+.retour-accueil {
+  color: #0f7b5f;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.inscription-link a:hover,
+.retour-accueil:hover {
+  text-decoration: underline;
+}
+
+/* RETOUR ACCUEIL */
+.retour-accueil {
+  display: block;
+  width: fit-content;
+  margin: 20px auto 0;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .connexion-page {
+    padding: 15px;
+  }
+
+  .connexion-card {
+    padding: 25px 20px;
+  }
+
+  .connexion-card h1 {
+    font-size: 24px;
+  }
+
+  .connexion-logo {
+    font-size: 27px;
+  }
+}

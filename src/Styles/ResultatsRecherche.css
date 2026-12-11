@@ -1,0 +1,241 @@
+/* PAGE GÉNÉRALE */
+.resultats-page {
+  min-height: 65vh;
+  padding-bottom: 70px;
+  background: #f7f9f8;
+}
+
+/* EN-TÊTE */
+.resultats-header {
+  padding: 65px 7% 55px;
+  text-align: center;
+  background: #ffffff;
+  border-bottom: 1px solid #e4ebe7;
+}
+
+.resultats-header span {
+  color: #0f7b5f;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.resultats-header h1 {
+  margin: 18px 0 12px;
+  color: #202b27;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.resultats-header p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #78847d;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* CONTENU */
+.resultats-content {
+  width: 86%;
+  max-width: 1200px;
+  margin: 50px auto 0;
+}
+
+.resultats-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.resultats-heading h2 {
+  margin: 0;
+  color: #202b27;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.resultats-heading span {
+  color: #78847d;
+  font-size: 14px;
+}
+
+/* GRILLE DES PHARMACIES */
+.resultats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* CARTE */
+.resultat-card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e5ebe7;
+  border-radius: 6px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.resultat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(32, 43, 39, 0.08);
+}
+
+.resultat-card img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.resultat-card-body {
+  padding: 22px;
+}
+
+.disponibilite {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 6px 10px;
+  background: #fff5e5;
+  color: #a56a16;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.resultat-card-body h3 {
+  margin: 0 0 14px;
+  color: #202b27;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.resultat-card-body p,
+.resultat-distance {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #78847d;
+  font-size: 13px;
+}
+
+.resultat-card-body p {
+  margin: 0 0 12px;
+}
+
+.resultat-card-body p svg,
+.resultat-distance svg {
+  flex-shrink: 0;
+  color: #0f7b5f;
+}
+
+.resultat-distance {
+  margin-bottom: 20px;
+}
+
+.resultat-card-body a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 16px;
+  border-top: 1px solid #edf0ee;
+  color: #0f7b5f;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.resultat-card-body a:hover {
+  color: #084f3d;
+}
+
+/* AUCUN RÉSULTAT */
+.aucun-resultat {
+  padding: 55px 20px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e5ebe7;
+  border-radius: 6px;
+}
+
+.aucun-resultat h3 {
+  margin: 0 0 12px;
+  color: #202b27;
+  font-size: 21px;
+}
+
+.aucun-resultat p {
+  max-width: 500px;
+  margin: 0 auto 22px;
+  color: #78847d;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.aucun-resultat a {
+  display: inline-block;
+  padding: 12px 22px;
+  background: #0f7b5f;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.aucun-resultat a:hover {
+  background: #0b624c;
+}
+
+/* TABLETTES */
+@media (max-width: 900px) {
+  .resultats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .resultats-content {
+    width: 90%;
+  }
+}
+
+/* TÉLÉPHONES */
+@media (max-width: 600px) {
+  .resultats-header {
+    padding: 45px 20px;
+  }
+
+  .resultats-header h1 {
+    font-size: 26px;
+  }
+
+  .resultats-header p {
+    font-size: 14px;
+  }
+
+  .resultats-content {
+    width: 90%;
+    margin-top: 35px;
+  }
+
+  .resultats-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .resultats-heading h2 {
+    font-size: 20px;
+  }
+
+  .resultats-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .resultat-card img {
+    height: 200px;
+  }
+}

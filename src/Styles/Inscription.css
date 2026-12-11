@@ -1,0 +1,201 @@
+/* PAGE D'INSCRIPTION */
+.inscription-page {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf5f1;
+  font-family: "DM Sans", sans-serif;
+  padding: 25px 20px;
+  box-sizing: border-box;
+}
+
+/* SECTION FORMULAIRE */
+.inscription-form-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARTE */
+.inscription-card {
+  width: 100%;
+  max-width: 500px;
+  padding: 30px 40px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+
+/* LOGO */
+.inscription-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #0f7b5f;
+  font-size: 30px;
+  font-weight: 800;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+
+/* TITRES */
+.inscription-card h1 {
+  text-align: center;
+  color: #202b27;
+  font-size: 27px;
+  margin: 0 0 8px;
+}
+
+.inscription-description {
+  text-align: center;
+  color: #78847d;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 23px;
+}
+
+/* FORMULAIRE */
+.inscription-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.inscription-form label {
+  color: #202b27;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+/* CHAMPS */
+.inscription-input {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  border: 1px solid #dce3df;
+  border-radius: 10px;
+  color: #78847d;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.inscription-input:focus-within {
+  border-color: #0f7b5f;
+}
+
+.inscription-input input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  color: #202b27;
+}
+
+.inscription-input input::placeholder {
+  color: #a0aaa4;
+}
+
+/* AFFICHER MOT DE PASSE */
+.password-toggle {
+  border: none;
+  background: transparent;
+  color: #78847d;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+/* BOUTON */
+.inscription-button {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #0f7b5f;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 5px;
+}
+
+.inscription-button:hover {
+  background: #0b624c;
+}
+
+/* SÉPARATEUR */
+.inscription-separator {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #78847d;
+  margin: 18px 0;
+}
+
+.inscription-separator span {
+  height: 1px;
+  flex: 1;
+  background: #dce3df;
+}
+
+/* LIEN CONNEXION */
+.connexion-link {
+  text-align: center;
+  color: #78847d;
+  font-size: 14px;
+  margin: 0;
+}
+
+.connexion-link a,
+.inscription-retour {
+  color: #0f7b5f;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.connexion-link a:hover,
+.inscription-retour:hover {
+  text-decoration: underline;
+}
+
+/* RETOUR ACCUEIL */
+.inscription-retour {
+  display: block;
+  width: fit-content;
+  margin: 18px auto 0;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .inscription-page {
+    padding: 15px;
+  }
+
+  .inscription-card {
+    padding: 25px 20px;
+  }
+
+  .inscription-card h1 {
+    font-size: 24px;
+  }
+
+  .inscription-logo {
+    font-size: 27px;
+  }
+}

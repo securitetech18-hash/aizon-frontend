@@ -1,0 +1,116 @@
+.categories-medicaments {
+  padding: 75px 7%;
+  background: #f7f9f8;
+}
+
+/* EN-TÊTE */
+.categories-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.categories-label {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #0f7b5f;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.categories-header h2 {
+  margin: 0 0 12px;
+  color: #202b27;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.categories-header p {
+  margin: 0;
+  color: #78847d;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* GRILLE */
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* CARTES */
+.categorie-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 145px;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e4ebe7;
+  border-left: 4px solid #0f7b5f;
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.categorie-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px rgba(15, 123, 95, 0.09);
+}
+
+.categorie-card h3 {
+  margin: 0 0 10px;
+  color: #202b27;
+  font-size: 18px;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.categorie-card:hover h3 {
+  color: #0f7b5f;
+}
+
+.categorie-card p {
+  margin: 0;
+  color: #78847d;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* TABLETTES */
+@media (max-width: 900px) {
+  .categories-medicaments {
+    padding: 60px 5%;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILES */
+@media (max-width: 600px) {
+  .categories-medicaments {
+    padding: 45px 20px;
+  }
+
+  .categories-header h2 {
+    font-size: 24px;
+  }
+
+  .categories-header p {
+    font-size: 14px;
+  }
+
+  .categories-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .categorie-card {
+    min-height: 120px;
+    padding: 20px;
+  }
+}

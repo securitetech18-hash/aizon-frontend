@@ -1,0 +1,253 @@
+.pharmacies-page {
+  min-height: 60vh;
+  background: #f7f9f8;
+}
+
+.pharmacies-hero {
+  padding: 75px 7%;
+  background: #edf5f1;
+}
+
+.pharmacies-hero-content {
+  max-width: 750px;
+}
+
+.pharmacies-label {
+  color: #0f7b5f;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 18px;
+}
+
+.pharmacies-hero h1 {
+  color: #202b27;
+  font-size: 44px;
+  line-height: 1.2;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.pharmacies-intro {
+  max-width: 550px;
+  color: #78847d;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .pharmacies-hero {
+    padding: 55px 5%;
+  }
+
+  .pharmacies-hero h1 {
+    font-size: 32px;
+  }
+
+  .pharmacies-intro {
+    font-size: 14px;
+  }
+}
+
+
+/* BARRE DE RECHERCHE */
+.pharmacies-search {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr auto;
+  gap: 15px;
+  align-items: center;
+  max-width: 1050px;
+  margin: -30px auto 50px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e9eeeb;
+  position: relative;
+}
+
+.search-input,
+.location-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: #f7f9f8;
+  color: #78847d;
+}
+
+.search-input input,
+.location-input input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #202b27;
+  font-size: 14px;
+}
+
+.search-button {
+  padding: 15px 24px;
+  border: none;
+  background: #0f7b5f;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.search-button:hover {
+  background: #0b634d;
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+  .pharmacies-search {
+    grid-template-columns: 1fr;
+    margin: -20px 5% 40px;
+    padding: 15px;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+}
+.pharmacies-filters {
+  max-width: 1050px;
+  margin: 0 auto 35px;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.filters-title h2 {
+  color: #202b27;
+  font-size: 23px;
+  margin-bottom: 7px;
+}
+
+.filters-title p {
+  color: #78847d;
+  font-size: 14px;
+}
+
+.filters-options {
+  display: flex;
+  gap: 12px;
+}
+
+.filters-options select {
+  padding: 12px 15px;
+  border: 1px solid #e1e8e4;
+  background: #ffffff;
+  color: #202b27;
+  font-size: 14px;
+  outline: none;
+}
+
+@media (max-width: 650px) {
+  .pharmacies-filters {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filters-options {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .filters-options select {
+    width: 100%;
+  }
+}
+.pharmacies-list {
+  max-width: 1050px;
+  margin: 0 auto 70px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.pharmacy-card {
+  background: #ffffff;
+  border: 1px solid #e9eeeb;
+  overflow: hidden;
+}
+
+.pharmacy-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+.pharmacy-info {
+  padding: 20px;
+}
+
+.pharmacy-status {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 10px;
+  margin-bottom: 14px;
+}
+
+.pharmacy-status.open {
+  color: #0f7b5f;
+  background: #e7f4ee;
+}
+
+.pharmacy-status.closed {
+  color: #b94b43;
+  background: #fbecea;
+}
+
+.pharmacy-info h3 {
+  color: #202b27;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.pharmacy-info p {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #78847d;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.pharmacy-distance {
+  display: block;
+  color: #78847d;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.pharmacy-info button {
+  width: 100%;
+  padding: 12px;
+  background: #0f7b5f;
+  color: white;
+  border: none;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pharmacy-info button:hover {
+  background: #0b634d;
+}
+
+@media (max-width: 800px) {
+  .pharmacies-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .pharmacies-list {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,51 @@
+.medicaments-hero {
+  padding: 75px 7%;
+  background: #edf5f1;
+}
+
+.medicaments-hero-content {
+  max-width: 750px;
+}
+
+.medicaments-label {
+  display: inline-block;
+  color: #0f7b5f;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 18px;
+}
+
+.medicaments-hero h1 {
+  max-width: 700px;
+  color: #202b27;
+  font-size: 43px;
+  line-height: 1.2;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.medicaments-hero h1 span {
+  color: #0f7b5f;
+}
+
+.medicaments-hero p {
+  max-width: 580px;
+  color: #78847d;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+  .medicaments-hero {
+    padding: 50px 5%;
+  }
+
+  .medicaments-hero h1 {
+    font-size: 30px;
+  }
+
+  .medicaments-hero p {
+    font-size: 14px;
+  }
+}

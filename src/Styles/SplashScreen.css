@@ -1,0 +1,95 @@
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf5f1;
+  font-family: "DM Sans", sans-serif;
+  animation: splash-disparition 0.5s ease;
+}
+
+.splash-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: splash-apparition 0.8s ease;
+}
+
+.splash-logo {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f7b5f;
+  color: white;
+  border-radius: 20px;
+  margin-bottom: 18px;
+}
+
+.splash-content h1 {
+  margin: 0;
+  color: #0f7b5f;
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.splash-content p {
+  margin: 10px 0 25px;
+  color: #78847d;
+  font-size: 14px;
+}
+
+.splash-loader {
+  width: 35px;
+  height: 4px;
+  background: #c9ded5;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.splash-loader::after {
+  content: "";
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  background: #0f7b5f;
+  border-radius: 10px;
+  animation: splash-chargement 1s infinite ease-in-out;
+}
+
+@keyframes splash-apparition {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes splash-disparition {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes splash-chargement {
+  from {
+    left: -50%;
+  }
+
+  to {
+    left: 100%;
+  }
+}

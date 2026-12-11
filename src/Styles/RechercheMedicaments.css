@@ -1,0 +1,78 @@
+.recherche-medicaments {
+  width: 100%;
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.recherche-medicaments-bar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  min-height: 65px;
+  padding: 8px 10px 8px 20px;
+  background: #ffffff;
+  border: 1px solid #e1e9e5;
+  border-radius: 6px;
+  box-shadow: 0 4px 15px rgba(15, 123, 95, 0.06);
+}
+
+.recherche-icon {
+  flex-shrink: 0;
+  color: #0f7b5f;
+}
+
+.recherche-medicaments-bar input {
+  flex: 1;
+  min-width: 0;
+  height: 45px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #202b27;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.recherche-medicaments-bar input::placeholder {
+  color: #9aa59f;
+}
+
+.recherche-medicaments-bar button {
+  min-height: 47px;
+  padding: 0 25px;
+  border: none;
+  border-radius: 4px;
+  background: #0f7b5f;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.recherche-medicaments-bar button:hover {
+  background: #0b624c;
+}
+
+@media (max-width: 600px) {
+  .recherche-medicaments {
+    margin: 20px auto;
+    padding: 0 15px;
+  }
+
+  .recherche-medicaments-bar {
+    gap: 10px;
+    padding: 7px 8px 7px 13px;
+  }
+
+  .recherche-medicaments-bar input {
+    font-size: 13px;
+  }
+
+  .recherche-medicaments-bar button {
+    padding: 0 13px;
+    font-size: 12px;
+  }
+}

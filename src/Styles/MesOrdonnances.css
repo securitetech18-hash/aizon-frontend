@@ -1,0 +1,467 @@
+.ordonnances-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: #f7f9f8;
+  color: #263b34;
+  font-family: "DM Sans", sans-serif;
+}
+
+.ordonnances-header {
+  margin-bottom: 30px;
+}
+
+.ordonnances-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #0f7b5f;
+  cursor: pointer;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.ordonnances-header h1 {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.ordonnances-header p,
+.ordonnances-action-content p,
+.ordonnances-section-title p {
+  color: #84958c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ordonnances-action {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: white;
+  border: 1px solid #e9efeb;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 35px;
+}
+
+.ordonnances-action-icon,
+.ordonnances-empty-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: #e6f4ec;
+  color: #0f7b5f;
+  flex-shrink: 0;
+}
+
+.ordonnances-action-content {
+  flex: 1;
+}
+
+.ordonnances-action-content h2 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.ordonnances-action-content p {
+  margin: 0;
+}
+
+.ordonnances-add-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 17px;
+  background: #0f7b5f;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ordonnances-add-button:hover {
+  background: #0b634d;
+}
+
+.ordonnances-history {
+  background: white;
+  border: 1px solid #e9efeb;
+  border-radius: 12px;
+  padding: 27px;
+}
+
+.ordonnances-section-title h2 {
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.ordonnances-section-title p {
+  margin-bottom: 25px;
+}
+
+.ordonnances-empty {
+  text-align: center;
+  padding: 45px 20px;
+  border: 1px dashed #dce7e0;
+  border-radius: 10px;
+}
+
+.ordonnances-empty-icon {
+  margin: 0 auto 17px;
+}
+
+.ordonnances-empty h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.ordonnances-empty p {
+  max-width: 450px;
+  margin: 0 auto 18px;
+  color: #84958c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ordonnances-empty span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #a17b39;
+  font-size: 12px;
+}
+
+
+/* FORMULAIRE D'ORDONNANCE */
+
+.ordonnance-form-section {
+  background: #ffffff;
+  border: 1px solid #e9efeb;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 35px;
+}
+
+.ordonnance-form-heading {
+  margin-bottom: 30px;
+}
+
+.ordonnance-form-heading h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.ordonnance-form-heading p,
+.ordonnance-help {
+  color: #84958c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ordonnance-form-group {
+  margin-bottom: 28px;
+}
+
+.ordonnance-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.ordonnance-help {
+  margin-bottom: 15px;
+}
+
+.ordonnance-upload-zone {
+  min-height: 150px;
+  border: 2px dashed #cbded3;
+  border-radius: 10px;
+  background: #f8fbf9;
+  color: #0f7b5f;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  text-align: center;
+  padding: 20px;
+  transition: 0.2s;
+}
+
+.ordonnance-upload-zone:hover {
+  background: #edf5f1;
+  border-color: #0f7b5f;
+}
+
+.ordonnance-upload-zone strong {
+  font-size: 14px;
+}
+
+.ordonnance-upload-zone span {
+  font-size: 12px;
+  color: #84958c;
+}
+
+.ordonnance-loading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #0f7b5f;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.ordonnance-photos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 160px));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.ordonnance-photo {
+  height: 155px;
+  position: relative;
+  border-radius: 9px;
+  overflow: hidden;
+  border: 1px solid #e5ece7;
+}
+
+.ordonnance-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ordonnance-remove-photo {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #d94848;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.ordonnance-photo-count {
+  color: #71847a;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.ordonnance-pharmacies-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ordonnance-pharmacie-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid #e5ece7;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.ordonnance-pharmacie-option:has(input:checked) {
+  border-color: #0f7b5f;
+  background: #f0f8f4;
+}
+
+.ordonnance-pharmacie-option input,
+.ordonnance-consentement input {
+  accent-color: #0f7b5f;
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+.ordonnance-pharmacie-option span,
+.ordonnance-pharmacie-option strong,
+.ordonnance-pharmacie-option small {
+  display: block;
+}
+
+.ordonnance-pharmacie-option strong {
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.ordonnance-pharmacie-option small {
+  font-size: 11px;
+  color: #84958c;
+}
+
+.ordonnance-consentement {
+  background: #f7f9f8;
+  border: 1px solid #e5ece7;
+  border-radius: 9px;
+  padding: 17px;
+  margin-bottom: 20px;
+}
+
+.ordonnance-consentement label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.ordonnance-consentement span {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #61736b;
+}
+
+.ordonnance-error,
+.ordonnance-success {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.ordonnance-error {
+  background: #fff0f0;
+  color: #c03939;
+}
+
+.ordonnance-success {
+  background: #eaf7ef;
+  color: #0f7b5f;
+}
+
+.ordonnance-submit-button {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #0f7b5f;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.ordonnance-submit-button:hover:not(:disabled) {
+  background: #0b634d;
+}
+
+.ordonnance-submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ordonnances-history-list {
+  display: grid;
+  gap: 18px;
+}
+
+.ordonnance-history-card {
+  background: #ffffff;
+  border: 1px solid #e5ece8;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.ordonnance-history-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.ordonnance-history-top h3 {
+  margin: 0 0 5px;
+}
+
+.ordonnance-history-top p {
+  margin: 0;
+  color: #718078;
+  font-size: 14px;
+}
+
+.ordonnance-history-infos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 18px 0;
+  color: #52635a;
+  font-size: 14px;
+}
+
+.ordonnance-history-pharmacies {
+  color: #52635a;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.ordonnance-history-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  background: #edf5f1;
+  color: #0f7b5f;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+
+@media (max-width: 650px) {
+  .ordonnance-form-section {
+    padding: 20px 15px;
+  }
+
+  .ordonnance-pharmacies-list {
+    grid-template-columns: 1fr;
+  }
+
+  .ordonnance-photos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+@media (max-width: 650px) {
+  .ordonnances-page {
+    padding: 23px 16px;
+  }
+
+  .ordonnances-action {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ordonnances-add-button {
+    width: 100%;
+  }
+
+  .ordonnances-history {
+    padding: 18px;
+  }
+}

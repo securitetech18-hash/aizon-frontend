@@ -1,0 +1,161 @@
+.catalogue-medicaments {
+  padding: 55px 7%;
+  background: #ffffff;
+}
+
+.catalogue-header {
+  margin-bottom: 30px;
+}
+
+.catalogue-label {
+  color: #0f7b5f;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.catalogue-header h2 {
+  margin-top: 10px;
+  color: #202b27;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.catalogue-header p {
+  margin-top: 10px;
+  color: #78847d;
+  font-size: 14px;
+}
+
+.catalogue-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.medicament-card {
+  padding: 20px;
+  border: 1px solid #e4ebe6;
+  background: #ffffff;
+  transition: 0.3s ease;
+}
+
+.medicament-card:hover {
+  border-color: #0f7b5f;
+  transform: translateY(-3px);
+}
+
+.medicament-image {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  display: block;
+  margin-bottom: 18px;
+  background: #f7f9f8;
+}
+
+.medicament-categorie {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #0f7b5f;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.medicament-card h3 {
+  margin-bottom: 12px;
+  color: #202b27;
+  font-size: 17px;
+}
+
+.medicament-card p {
+  min-height: 60px;
+  margin-bottom: 20px;
+  color: #78847d;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.medicament-card button {
+  padding: 11px 16px;
+  border: 1px solid #0f7b5f;
+  background: transparent;
+  color: #0f7b5f;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.medicament-card button:hover {
+  background: #0f7b5f;
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .catalogue-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .catalogue-medicaments {
+    padding: 40px 5%;
+  }
+
+  .catalogue-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.medicament-details-link {
+  display: inline-block;
+  padding: 11px 16px;
+  border: 1px solid #0f7b5f;
+  background: transparent;
+  color: #0f7b5f;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.medicament-details-link:hover {
+  background: #0f7b5f;
+  color: #ffffff;
+}
+
+.catalogue-empty {
+  padding: 45px 20px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e5ebe7;
+}
+
+.catalogue-empty h3 {
+  margin-bottom: 10px;
+  color: #202b27;
+  font-size: 20px;
+}
+
+.catalogue-empty p {
+  color: #78847d;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.effacer-recherche {
+  padding: 8px 12px;
+  border: none;
+  background: transparent;
+  color: #0f7b5f;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.catalogue-medicaments {
+  scroll-margin-top: 20px;
+}
+
+.catalogue-header {
+  margin-bottom: 25px;
+}
