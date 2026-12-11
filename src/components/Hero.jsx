@@ -1,6 +1,6 @@
 import { MapPin } from "lucide-react";
 import heroImage from "../assets/femme-verte.png";
-import "../styles/Hero.css";
+import "../Styles/Hero.css";
 
 function Hero() {
   return (

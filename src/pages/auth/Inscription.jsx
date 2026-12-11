@@ -10,7 +10,7 @@ import {
   ArrowRight
 } from "lucide-react";
 
-import "../../styles/Inscription.css";
+import "../../Styles/Inscription.css";
 
 function Inscription() {
   const [afficherMotDePasse, setAfficherMotDePasse] = useState(false);

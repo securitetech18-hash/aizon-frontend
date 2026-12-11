@@ -12,7 +12,7 @@ import {
   HeartPulse,
 } from "lucide-react";
 
-import "../../styles/EspacePatient.css";
+import "../../Styles/EspacePatient.css";
 
 function EspacePatient() {
   const navigate = useNavigate();

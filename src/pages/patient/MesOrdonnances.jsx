@@ -15,7 +15,7 @@ import {
   LoaderCircle,
 } from "lucide-react";
 
-import "../../styles/MesOrdonnances.css";
+import "../../Styles/MesOrdonnances.css";
 
 const API_URL = "http://localhost:5000/api";
 

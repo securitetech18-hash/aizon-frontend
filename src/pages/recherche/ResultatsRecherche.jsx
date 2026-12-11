@@ -8,7 +8,7 @@ import cristal from "../../assets/cristal.png";
 import menontin from "../../assets/menontin.png";
 import saintMichel from "../../assets/saint-michel.png";
 
-import "../../styles/ResultatsRecherche.css";
+import "../../Styles/ResultatsRecherche.css";
 
 // Pharmacies de démonstration
 const pharmacies = [

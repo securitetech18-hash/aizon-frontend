@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Search } from "lucide-react";
-import "../styles/SearchBar.css";
+import "../Styles/SearchBar.css";
 
 function SearchBar() {
   const [recherche, setRecherche] = useState("");

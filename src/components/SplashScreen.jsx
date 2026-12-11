@@ -1,5 +1,5 @@
 import { Plus } from "lucide-react";
-import "../styles/SplashScreen.css";
+import "../Styles/SplashScreen.css";
 
 function SplashScreen() {
   return (

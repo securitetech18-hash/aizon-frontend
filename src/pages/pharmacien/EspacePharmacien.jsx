@@ -17,7 +17,7 @@ import {
   FileImage
 } from "lucide-react";
 
-import "../../styles/EspacePharmacien.css";
+import "../../Styles/EspacePharmacien.css";
 
 function EspacePharmacien() {
   const navigate = useNavigate();

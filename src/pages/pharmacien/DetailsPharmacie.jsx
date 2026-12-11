@@ -8,7 +8,7 @@ import { MapContainer, TileLayer, Marker, Popup } from "react-leaflet";
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 
-import "../../styles/DetailsPharmacie.css";
+import "../../Styles/DetailsPharmacie.css";
 
 import cristal from "../../assets/cristal.png";
 import menontin from "../../assets/menontin.png";

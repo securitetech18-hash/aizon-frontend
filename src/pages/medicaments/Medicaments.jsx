@@ -6,7 +6,7 @@ import Footer from "../../components/Footer";
 import RechercheMedicaments from "../../components/medicaments/RechercheMedicaments";
 import CatalogueMedicaments from "../../components/medicaments/CatalogueMedicaments";
 
-import "../../styles/Medicaments.css";
+import "../../Styles/Medicaments.css";
 
 function Medicaments() {
   const [recherche, setRecherche] = useState("");

@@ -3,7 +3,7 @@ import { useParams, Link } from "react-router-dom";
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 
-import "../../styles/DetailsMedicament.css";
+import "../../Styles/DetailsMedicament.css";
 
 import paracetamol from "../../assets/medicaments/paracetamol.png";
 import amoxicilline from "../../assets/medicaments/amoxicilline.png";

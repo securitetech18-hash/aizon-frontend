@@ -1,5 +1,5 @@
 import { Search } from "lucide-react";
-import "../../styles/RechercheMedicaments.css";
+import "../../Styles/RechercheMedicaments.css";
 
 function RechercheMedicaments({ recherche, setRecherche }) {
   return (

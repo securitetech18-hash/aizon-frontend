@@ -4,7 +4,7 @@ import pharmacieApropos from "../../assets/histoire.png";
 import missionAizon from "../../assets/missions.png";
 import vision from "../../assets/vision.png";
 
-import "../../styles/APropos.css";
+import "../../Styles/APropos.css";
 
 function APropos() {
   return (

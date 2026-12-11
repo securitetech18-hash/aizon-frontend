@@ -1,4 +1,4 @@
-import "../../styles/CatalogueMedicaments.css";
+import "../../Styles/CatalogueMedicaments.css";
 import { Link } from "react-router-dom";
 
 import paracetamol from "../../assets/medicaments/paracetamol.png";
