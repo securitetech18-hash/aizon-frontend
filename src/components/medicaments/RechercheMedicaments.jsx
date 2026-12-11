@@ -1,4 +1,4 @@
-import { Search } from "lucide-react";
+﻿import { Search } from "lucide-react";
 import "../../Styles/RechercheMedicaments.css";
 
 function RechercheMedicaments({ recherche, setRecherche }) {
@@ -12,7 +12,7 @@ function RechercheMedicaments({ recherche, setRecherche }) {
 
         <input
           type="text"
-          placeholder="Rechercher un médicament..."
+          placeholder="Rechercher un mÃ©dicament..."
           value={recherche}
           onChange={(e) => setRecherche(e.target.value)}
         />

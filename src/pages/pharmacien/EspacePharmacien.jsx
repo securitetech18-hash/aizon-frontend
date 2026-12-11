@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 
 import {
@@ -32,16 +32,16 @@ function EspacePharmacien() {
   const [erreur, setErreur] = useState("");
   const [photosParOrdonnance, setPhotosParOrdonnance] = useState({});
 
-  const API_URL = "http://localhost:5000/api";
+  const API_URL = "https://aizon-backend.vercel.app/api";
 
-  // RÉCUPÉRER LES ORDONNANCES
+  // RÃ‰CUPÃ‰RER LES ORDONNANCES
   useEffect(() => {
     async function chargerOrdonnances() {
       try {
         const token = localStorage.getItem("token");
 
         if (!token) {
-          throw new Error("Veuillez vous connecter à nouveau.");
+          throw new Error("Veuillez vous connecter Ã  nouveau.");
         }
 
         const reponse = await fetch(
@@ -58,7 +58,7 @@ function EspacePharmacien() {
 
         if (!reponse.ok) {
           throw new Error(
-            donnees.message || "Impossible de récupérer les demandes."
+            donnees.message || "Impossible de rÃ©cupÃ©rer les demandes."
           );
         }
 
@@ -141,19 +141,19 @@ function EspacePharmacien() {
   // CALCUL DES STATISTIQUES
   const demandesEnAttente = ordonnances.filter(
     ordonnance =>
-      ordonnance.statut === "Envoyée" ||
+      ordonnance.statut === "EnvoyÃ©e" ||
       ordonnance.statut === "En cours de traitement"
   ).length;
 
   const demandesRepondues = ordonnances.filter(
-    ordonnance => ordonnance.statut === "Répondue"
+    ordonnance => ordonnance.statut === "RÃ©pondue"
   ).length;
 
   const commandesPretes = ordonnances.filter(
-    ordonnance => ordonnance.statut === "Prête à retirer"
+    ordonnance => ordonnance.statut === "PrÃªte Ã  retirer"
   ).length;
 
-  // DÉCONNEXION
+  // DÃ‰CONNEXION
   function gererDeconnexion() {
     localStorage.removeItem("token");
     localStorage.removeItem("utilisateur");
@@ -163,7 +163,7 @@ function EspacePharmacien() {
   return (
     <div className="pharmacien-dashboard">
 
-      {/* MENU LATÉRAL */}
+      {/* MENU LATÃ‰RAL */}
       <aside className="pharmacien-sidebar">
 
         <Link to="/" className="pharmacien-logo">
@@ -192,20 +192,20 @@ function EspacePharmacien() {
 
           <button type="button" className="pharmacien-nav-link" disabled>
             <Pill size={19} />
-            Médicaments
-            <span className="pharmacien-coming-soon">Bientôt</span>
+            MÃ©dicaments
+            <span className="pharmacien-coming-soon">BientÃ´t</span>
           </button>
 
           <button type="button" className="pharmacien-nav-link" disabled>
             <ShoppingBag size={19} />
-            Commandes à préparer
-            <span className="pharmacien-coming-soon">Bientôt</span>
+            Commandes Ã  prÃ©parer
+            <span className="pharmacien-coming-soon">BientÃ´t</span>
           </button>
 
           <button type="button" className="pharmacien-nav-link" disabled>
             <Bell size={19} />
             Notifications
-            <span className="pharmacien-coming-soon">Bientôt</span>
+            <span className="pharmacien-coming-soon">BientÃ´t</span>
           </button>
 
         </nav>
@@ -217,7 +217,7 @@ function EspacePharmacien() {
             onClick={gererDeconnexion}
           >
             <LogOut size={19} />
-            Déconnexion
+            DÃ©connexion
           </button>
         </div>
 
@@ -226,7 +226,7 @@ function EspacePharmacien() {
       {/* CONTENU PRINCIPAL */}
       <main className="pharmacien-main">
 
-        {/* EN-TÊTE */}
+        {/* EN-TÃŠTE */}
         <header className="pharmacien-header">
 
           <div>
@@ -263,7 +263,7 @@ function EspacePharmacien() {
             </h2>
 
             <p>
-              Gérez les demandes d'ordonnances et accompagnez
+              GÃ©rez les demandes d'ordonnances et accompagnez
               les patients de votre pharmacie.
             </p>
 
@@ -285,7 +285,7 @@ function EspacePharmacien() {
           <div className="pharmacien-section-heading">
             <div>
               <h2>Vue d'ensemble</h2>
-              <p>{pharmacie || "Activité de votre pharmacie"}</p>
+              <p>{pharmacie || "ActivitÃ© de votre pharmacie"}</p>
             </div>
           </div>
 
@@ -296,7 +296,7 @@ function EspacePharmacien() {
                 <ClipboardList size={23} />
               </div>
               <div>
-                <span>Demandes reçues</span>
+                <span>Demandes reÃ§ues</span>
                 <h3>{ordonnances.length}</h3>
               </div>
             </div>
@@ -316,7 +316,7 @@ function EspacePharmacien() {
                 <CheckCircle size={23} />
               </div>
               <div>
-                <span>Répondues</span>
+                <span>RÃ©pondues</span>
                 <h3>{demandesRepondues}</h3>
               </div>
             </div>
@@ -326,7 +326,7 @@ function EspacePharmacien() {
                 <ShoppingBag size={23} />
               </div>
               <div>
-                <span>Prêtes à retirer</span>
+                <span>PrÃªtes Ã  retirer</span>
                 <h3>{commandesPretes}</h3>
               </div>
             </div>
@@ -334,13 +334,13 @@ function EspacePharmacien() {
           </div>
         </section>
 
-        {/* ACCÈS RAPIDES */}
+        {/* ACCÃˆS RAPIDES */}
         <section className="pharmacien-section">
 
           <div className="pharmacien-section-heading">
             <div>
               <h2>Mes services</h2>
-              <p>Accédez rapidement à vos activités.</p>
+              <p>AccÃ©dez rapidement Ã  vos activitÃ©s.</p>
             </div>
           </div>
 
@@ -351,7 +351,7 @@ function EspacePharmacien() {
                 <FileText size={25} />
               </div>
               <h3>Demandes d'ordonnances</h3>
-              <p>Consultez les ordonnances envoyées par les patients.</p>
+              <p>Consultez les ordonnances envoyÃ©es par les patients.</p>
               <span>Consulter <ArrowRight size={16} /></span>
             </a>
 
@@ -359,10 +359,10 @@ function EspacePharmacien() {
               <div className="pharmacien-service-icon blue-stat">
                 <Pill size={25} />
               </div>
-              <h3>Gestion des médicaments</h3>
-              <p>Gérez les médicaments, les prix et les disponibilités.</p>
+              <h3>Gestion des mÃ©dicaments</h3>
+              <p>GÃ©rez les mÃ©dicaments, les prix et les disponibilitÃ©s.</p>
               <span className="pharmacien-service-status">
-                Bientôt disponible
+                BientÃ´t disponible
               </span>
             </div>
 
@@ -370,10 +370,10 @@ function EspacePharmacien() {
               <div className="pharmacien-service-icon orange-stat">
                 <ShoppingBag size={25} />
               </div>
-              <h3>Commandes à préparer</h3>
-              <p>Retrouvez les médicaments réservés par les patients.</p>
+              <h3>Commandes Ã  prÃ©parer</h3>
+              <p>Retrouvez les mÃ©dicaments rÃ©servÃ©s par les patients.</p>
               <span className="pharmacien-service-status">
-                Bientôt disponible
+                BientÃ´t disponible
               </span>
             </div>
 
@@ -382,22 +382,22 @@ function EspacePharmacien() {
                 <Bell size={25} />
               </div>
               <h3>Notifications</h3>
-              <p>Suivez les nouvelles demandes et les activités.</p>
+              <p>Suivez les nouvelles demandes et les activitÃ©s.</p>
               <span className="pharmacien-service-status">
-                Bientôt disponible
+                BientÃ´t disponible
               </span>
             </div>
 
           </div>
         </section>
 
-        {/* DERNIÈRES DEMANDES */}
+        {/* DERNIÃˆRES DEMANDES */}
         <section className="pharmacien-section" id="demandes">
 
           <div className="pharmacien-section-heading">
             <div>
-              <h2>Dernières demandes</h2>
-              <p>Les ordonnances transmises à votre pharmacie.</p>
+              <h2>DerniÃ¨res demandes</h2>
+              <p>Les ordonnances transmises Ã  votre pharmacie.</p>
             </div>
           </div>
 
@@ -418,8 +418,8 @@ function EspacePharmacien() {
               <ClipboardList size={42} />
               <h3>Aucune demande pour le moment</h3>
               <p>
-                Les nouvelles ordonnances envoyées à votre
-                pharmacie apparaîtront ici.
+                Les nouvelles ordonnances envoyÃ©es Ã  votre
+                pharmacie apparaÃ®tront ici.
               </p>
             </div>
           )}
@@ -443,7 +443,7 @@ function EspacePharmacien() {
 
                     <div className="pharmacien-ordonnance-titre">
                       <h3>Demande d'ordonnance</h3>
-                      <span>Référence : {ordonnance._id}</span>
+                      <span>RÃ©fÃ©rence : {ordonnance._id}</span>
                     </div>
 
                     <span className="pharmacien-statut">
@@ -508,7 +508,7 @@ function EspacePharmacien() {
         </section>
 
         <footer className="pharmacien-footer">
-          © 2026 AIZON — Votre santé, à proximité.
+          Â© 2026 AIZON â€” Votre santÃ©, Ã  proximitÃ©.
         </footer>
 
       </main>

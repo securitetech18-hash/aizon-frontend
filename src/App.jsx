@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 
 import Home from "./pages/Home";
@@ -18,7 +18,7 @@ import EspaceAdmin from "./pages/admin/EspaceAdmin";
 
 import SplashScreen from "./components/SplashScreen";
 
-// Vérifier si l'utilisateur a le bon rôle
+// VÃ©rifier si l'utilisateur a le bon rÃ´le
 function RouteProtegee({ roleAutorise, children }) {
   const token = localStorage.getItem("token");
   const utilisateurStocke = localStorage.getItem("utilisateur");
@@ -124,3 +124,4 @@ function App() {
 }
 
 export default App;
+

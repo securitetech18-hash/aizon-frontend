@@ -1,4 +1,4 @@
-import Navbar from "../../components/Navbar";
+﻿import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 import pharmacieApropos from "../../assets/histoire.png";
 import missionAizon from "../../assets/missions.png";
@@ -14,17 +14,17 @@ function APropos() {
       <main className="apropos-page">
         <section className="apropos-hero">
           <div className="apropos-hero-content">
-            <span>À PROPOS D'AIZON</span>
+            <span>Ã€ PROPOS D'AIZON</span>
 
             <h1>
-              La santé de proximité,
+              La santÃ© de proximitÃ©,
               <br />
-              plus accessible au Bénin.
+              plus accessible au BÃ©nin.
             </h1>
 
             <p>
-              AIZON facilite la recherche de pharmacies et l'accès aux
-              informations sur les médicaments partout au Bénin.
+              AIZON facilite la recherche de pharmacies et l'accÃ¨s aux
+              informations sur les mÃ©dicaments partout au BÃ©nin.
             </p>
           </div>
         </section>
@@ -34,26 +34,26 @@ function APropos() {
               <span className="apropos-label">QUI SOMMES-NOUS ?</span>
 
               <h2>
-                Une solution pensée pour faciliter la recherche de pharmacies.
+                Une solution pensÃ©e pour faciliter la recherche de pharmacies.
               </h2>
 
               <p>
                 Trouver une pharmacie ou obtenir des informations sur un
-                médicament peut parfois demander du temps et des déplacements.
-                AIZON est une plateforme conçue pour simplifier cette recherche
-                au Bénin.
+                mÃ©dicament peut parfois demander du temps et des dÃ©placements.
+                AIZON est une plateforme conÃ§ue pour simplifier cette recherche
+                au BÃ©nin.
               </p>
 
               <p>
                 Notre objectif est de rapprocher les utilisateurs des pharmacies
                 en leur permettant de consulter plus facilement les informations
-                utiles : localisation, coordonnées et renseignements sur les
-                médicaments proposés dans notre catalogue.
+                utiles : localisation, coordonnÃ©es et renseignements sur les
+                mÃ©dicaments proposÃ©s dans notre catalogue.
               </p>
             </div>
 
             <div className="histoire-image">
-              <img src={pharmacieApropos} alt="Intérieur d'une pharmacie" />
+              <img src={pharmacieApropos} alt="IntÃ©rieur d'une pharmacie" />
             </div>
           </div>
         </section>
@@ -70,19 +70,19 @@ function APropos() {
               <span className="apropos-label">NOTRE MISSION</span>
 
               <h2>
-                Simplifier l'accès aux pharmacies et aux informations de santé.
+                Simplifier l'accÃ¨s aux pharmacies et aux informations de santÃ©.
               </h2>
 
               <p>
                 AIZON a pour mission de faciliter le quotidien des populations
-                au Bénin en rendant la recherche de pharmacies plus simple et
+                au BÃ©nin en rendant la recherche de pharmacies plus simple et
                 plus rapide.
               </p>
 
               <p>
-                Nous souhaitons permettre à chacun de localiser les pharmacies,
-                consulter leurs coordonnées et découvrir des informations utiles
-                sur les médicaments disponibles dans notre catalogue.
+                Nous souhaitons permettre Ã  chacun de localiser les pharmacies,
+                consulter leurs coordonnÃ©es et dÃ©couvrir des informations utiles
+                sur les mÃ©dicaments disponibles dans notre catalogue.
               </p>
             </div>
           </div>
@@ -93,18 +93,18 @@ function APropos() {
               <span className="apropos-label">NOTRE VISION</span>
 
               <h2>
-                Un accès aux services pharmaceutiques plus simple pour tous.
+                Un accÃ¨s aux services pharmaceutiques plus simple pour tous.
               </h2>
 
               <p>
-                Nous imaginons un Bénin où chacun peut trouver plus facilement
-                une pharmacie, connaître sa localisation et accéder aux
-                informations utiles avant de se déplacer.
+                Nous imaginons un BÃ©nin oÃ¹ chacun peut trouver plus facilement
+                une pharmacie, connaÃ®tre sa localisation et accÃ©der aux
+                informations utiles avant de se dÃ©placer.
               </p>
 
               <p>
-                À travers AIZON, nous souhaitons contribuer à un environnement
-                où le numérique rapproche les populations des services
+                Ã€ travers AIZON, nous souhaitons contribuer Ã  un environnement
+                oÃ¹ le numÃ©rique rapproche les populations des services
                 pharmaceutiques et facilite leur quotidien.
               </p>
             </div>
@@ -112,7 +112,7 @@ function APropos() {
             <div className="vision-image">
               <img
                 src={vision}
-                alt="Pharmacie moderne et bien organisée"
+                alt="Pharmacie moderne et bien organisÃ©e"
               />
             </div>
           </div>
@@ -125,3 +125,4 @@ function APropos() {
 }
 
 export default APropos;
+

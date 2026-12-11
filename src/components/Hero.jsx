@@ -1,4 +1,4 @@
-import { MapPin } from "lucide-react";
+﻿import { MapPin } from "lucide-react";
 import heroImage from "../assets/femme-verte.png";
 import "../Styles/Hero.css";
 
@@ -14,18 +14,18 @@ function Hero() {
           
 
           <p className="hero-slogan">
-            Votre santé, à proximité.
+            Votre santÃ©, Ã  proximitÃ©.
           </p>
 
           <h1>
-            Trouvez vos médicaments
+            Trouvez vos mÃ©dicaments
             <br />
             <span>simplement.</span>
           </h1>
 
           <div className="hero-location">
             <MapPin size={18} />
-            <span>Cotonou, Bénin</span>
+            <span>Cotonou, BÃ©nin</span>
           </div>
 
         </div>

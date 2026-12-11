@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Mail, Lock, Eye, EyeOff, ArrowRight } from "lucide-react";
 
@@ -24,7 +24,7 @@ function Connexion() {
     try {
       setChargement(true);
 
-      const reponse = await fetch("http://localhost:5000/api/auth/connexion", {
+      const reponse = await fetch("https://aizon-backend.vercel.app/api/auth/connexion", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -46,7 +46,7 @@ function Connexion() {
       localStorage.setItem("token", donnees.token);
       localStorage.setItem("utilisateur", JSON.stringify(donnees.utilisateur));
 
-      // Rediriger selon le rôle de l'utilisateur
+      // Rediriger selon le rÃ´le de l'utilisateur
       const role = donnees.utilisateur.role;
 
       if (role === "patient") {
@@ -56,7 +56,7 @@ function Connexion() {
       } else if (role === "admin") {
         navigate("/admin");
       } else {
-        setErreur("Rôle utilisateur non reconnu.");
+        setErreur("RÃ´le utilisateur non reconnu.");
       }
     } catch (error) {
       console.error("Erreur connexion :", error);
@@ -77,7 +77,7 @@ function Connexion() {
 
           <h1>Bienvenue sur AIZON</h1>
 
-          <p className="connexion-description">Connectez-vous à votre compte</p>
+          <p className="connexion-description">Connectez-vous Ã  votre compte</p>
 
           <form className="connexion-form" onSubmit={gererConnexion}>
             <label htmlFor="email">Adresse e-mail</label>
@@ -141,7 +141,7 @@ function Connexion() {
           </p>
 
           <Link to="/" className="retour-accueil">
-            ← Retour à l'accueil
+            â† Retour Ã  l'accueil
           </Link>
         </div>
       </section>
@@ -150,3 +150,4 @@ function Connexion() {
 }
 
 export default Connexion;
+

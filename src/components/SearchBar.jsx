@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Search } from "lucide-react";
 import "../Styles/SearchBar.css";
@@ -24,7 +24,7 @@ function SearchBar() {
 
         <input
           type="text"
-          placeholder="Quel médicament recherchez-vous ?"
+          placeholder="Quel mÃ©dicament recherchez-vous ?"
           value={recherche}
           onChange={(e) => setRecherche(e.target.value)}
         />

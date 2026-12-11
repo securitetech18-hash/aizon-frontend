@@ -1,4 +1,4 @@
-import { useSearchParams, Link } from "react-router-dom";
+﻿import { useSearchParams, Link } from "react-router-dom";
 import { MapPin, Navigation, ArrowRight } from "lucide-react";
 
 import Navbar from "../../components/Navbar";
@@ -10,7 +10,7 @@ import saintMichel from "../../assets/saint-michel.png";
 
 import "../../Styles/ResultatsRecherche.css";
 
-// Pharmacies de démonstration
+// Pharmacies de dÃ©monstration
 const pharmacies = [
   {
     id: 1,
@@ -22,7 +22,7 @@ const pharmacies = [
   },
   {
     id: 2,
-    nom: "Pharmacie Ménontin",
+    nom: "Pharmacie MÃ©nontin",
     quartier: "Haie Vive, Cotonou",
     distance: "2,5 km",
     image: menontin,
@@ -38,13 +38,13 @@ const pharmacies = [
   },
 ];
 
-// Catalogue des médicaments
+// Catalogue des mÃ©dicaments
 const medicaments = [
-  { id: 1, nom: "Paracétamol 500 mg" },
+  { id: 1, nom: "ParacÃ©tamol 500 mg" },
   { id: 2, nom: "Amoxicilline 500 mg" },
   { id: 3, nom: "Vitamine C 1000 mg" },
-  { id: 4, nom: "Artéméther-Luméfantrine" },
-  { id: 5, nom: "Crème hydratante" },
+  { id: 4, nom: "ArtÃ©mÃ©ther-LumÃ©fantrine" },
+  { id: 5, nom: "CrÃ¨me hydratante" },
   { id: 6, nom: "Sirop contre la toux" },
 ];
 
@@ -62,7 +62,7 @@ function ResultatsRecherche() {
 
   const recherche = searchParams.get("medicament") || "";
 
-  // Rechercher le médicament
+  // Rechercher le mÃ©dicament
   const medicament = medicaments.find((item) =>
     normaliserTexte(item.nom).includes(normaliserTexte(recherche))
   );
@@ -81,12 +81,12 @@ function ResultatsRecherche() {
       <main className="resultats-page">
 
         <section className="resultats-header">
-          <span>RÉSULTATS DE RECHERCHE</span>
+          <span>RÃ‰SULTATS DE RECHERCHE</span>
 
           <h1>Recherche : {recherche}</h1>
 
           <p>
-            Retrouvez les pharmacies associées à votre médicament.
+            Retrouvez les pharmacies associÃ©es Ã  votre mÃ©dicament.
           </p>
         </section>
 
@@ -96,7 +96,7 @@ function ResultatsRecherche() {
             <h2>Pharmacies correspondantes</h2>
 
             <span>
-              {pharmaciesCorrespondantes.length} résultat(s)
+              {pharmaciesCorrespondantes.length} rÃ©sultat(s)
             </span>
           </div>
 
@@ -116,7 +116,7 @@ function ResultatsRecherche() {
                   <div className="resultat-card-body">
 
                     <span className="disponibilite">
-                      Disponibilité à confirmer
+                      DisponibilitÃ© Ã  confirmer
                     </span>
 
                     <h3>{pharmacie.nom}</h3>
@@ -148,12 +148,12 @@ function ResultatsRecherche() {
 
             <div className="aucun-resultat">
 
-              <h3>Aucune pharmacie trouvée</h3>
+              <h3>Aucune pharmacie trouvÃ©e</h3>
 
               <p>
                 {recherche
-                  ? "Nous n'avons pas trouvé de pharmacie associée à ce médicament dans notre démonstration."
-                  : "Veuillez saisir le nom d'un médicament pour effectuer une recherche."}
+                  ? "Nous n'avons pas trouvÃ© de pharmacie associÃ©e Ã  ce mÃ©dicament dans notre dÃ©monstration."
+                  : "Veuillez saisir le nom d'un mÃ©dicament pour effectuer une recherche."}
               </p>
 
               <Link to="/medicaments">

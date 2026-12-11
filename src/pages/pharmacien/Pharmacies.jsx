@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { Search, MapPin } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import Navbar from "../../components/Navbar";
@@ -25,17 +25,17 @@ function Pharmacies() {
   const [ville, setVille] = useState("");
   const [statut, setStatut] = useState("");
 
-  // RÉCUPÉRER LES PHARMACIES DEPUIS LE BACKEND
+  // RÃ‰CUPÃ‰RER LES PHARMACIES DEPUIS LE BACKEND
   useEffect(() => {
     async function chargerPharmacies() {
       try {
-        const reponse = await fetch("http://localhost:5000/api/pharmacies");
+        const reponse = await fetch("https://aizon-backend.vercel.app/api/pharmacies");
 
         const donnees = await reponse.json();
 
         if (!reponse.ok) {
           throw new Error(
-            donnees.message || "Impossible de récupérer les pharmacies.",
+            donnees.message || "Impossible de rÃ©cupÃ©rer les pharmacies.",
           );
         }
 
@@ -50,7 +50,7 @@ function Pharmacies() {
     chargerPharmacies();
   }, []);
 
-  // ASSOCIER CHAQUE PHARMACIE À SON IMAGE LOCALE
+  // ASSOCIER CHAQUE PHARMACIE Ã€ SON IMAGE LOCALE
   function obtenirImage(pharmacie) {
     const nom = (pharmacie.nom || "").toLowerCase();
 
@@ -98,15 +98,15 @@ function Pharmacies() {
       <main className="pharmacies-page">
         <section className="pharmacies-hero">
           <div className="pharmacies-hero-content">
-            <p className="pharmacies-label">NOTRE RÉSEAU DE PHARMACIES</p>
+            <p className="pharmacies-label">NOTRE RÃ‰SEAU DE PHARMACIES</p>
 
             <h1>
               Trouvez une pharmacie <br />
-              près de chez vous.
+              prÃ¨s de chez vous.
             </h1>
 
             <p className="pharmacies-intro">
-              Découvrez les pharmacies autour de vous et accédez facilement à
+              DÃ©couvrez les pharmacies autour de vous et accÃ©dez facilement Ã 
               leurs informations.
             </p>
           </div>
@@ -147,8 +147,8 @@ function Pharmacies() {
 
         <section className="pharmacies-filters">
           <div className="filters-title">
-            <h2>Pharmacies à proximité</h2>
-            <p>Explorez les pharmacies disponibles près de vous.</p>
+            <h2>Pharmacies Ã  proximitÃ©</h2>
+            <p>Explorez les pharmacies disponibles prÃ¨s de vous.</p>
           </div>
 
           <div className="filters-options">
@@ -162,7 +162,7 @@ function Pharmacies() {
             <select value={statut} onChange={(e) => setStatut(e.target.value)}>
               <option value="">Tous les statuts</option>
               <option value="ouverte">Ouverte maintenant</option>
-              <option value="fermee">Fermée</option>
+              <option value="fermee">FermÃ©e</option>
             </select>
           </div>
         </section>
@@ -173,7 +173,7 @@ function Pharmacies() {
           {!chargement && erreur && <p>{erreur}</p>}
 
           {!chargement && !erreur && pharmaciesFiltrees.length === 0 && (
-            <p>Aucune pharmacie trouvée.</p>
+            <p>Aucune pharmacie trouvÃ©e.</p>
           )}
 
           {!chargement &&
@@ -195,12 +195,12 @@ function Pharmacies() {
                     )}
 
                     {estFermee && (
-                      <span className="pharmacy-status closed">Fermée</span>
+                      <span className="pharmacy-status closed">FermÃ©e</span>
                     )}
 
                     {!estOuverte && !estFermee && (
                       <span className="pharmacy-status">
-                        Statut non renseigné
+                        Statut non renseignÃ©
                       </span>
                     )}
 
@@ -215,7 +215,7 @@ function Pharmacies() {
                       type="button"
                       onClick={() => navigate(`/pharmacies/${pharmacie._id}`)}
                     >
-                      Voir les détails
+                      Voir les dÃ©tails
                     </button>
                   </div>
                 </div>
@@ -230,3 +230,4 @@ function Pharmacies() {
 }
 
 export default Pharmacies;
+

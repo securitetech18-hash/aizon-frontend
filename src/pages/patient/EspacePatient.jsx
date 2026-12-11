@@ -1,4 +1,4 @@
-import { Link, useNavigate } from "react-router-dom";
+﻿import { Link, useNavigate } from "react-router-dom";
 import {
   LayoutDashboard,
   MapPin,
@@ -17,10 +17,10 @@ import "../../Styles/EspacePatient.css";
 function EspacePatient() {
   const navigate = useNavigate();
 
-  // Récupérer les informations du patient connecté
+  // RÃ©cupÃ©rer les informations du patient connectÃ©
   const utilisateur = JSON.parse(localStorage.getItem("utilisateur") || "{}");
 
-  // Déconnexion
+  // DÃ©connexion
   function gererDeconnexion() {
     localStorage.removeItem("token");
     localStorage.removeItem("utilisateur");
@@ -29,7 +29,7 @@ function EspacePatient() {
 
   return (
     <div className="patient-dashboard">
-      {/* MENU LATÉRAL */}
+      {/* MENU LATÃ‰RAL */}
       <aside className="patient-sidebar">
         <Link to="/" className="patient-logo">
           <span className="patient-logo-icon">+</span>
@@ -51,7 +51,7 @@ function EspacePatient() {
 
           <Link to="/medicaments" className="patient-nav-link">
             <Pill size={19} />
-            Médicaments
+            MÃ©dicaments
           </Link>
 
           <Link to="/espace-patient/ordonnances" className="patient-nav-link">
@@ -62,7 +62,7 @@ function EspacePatient() {
           <button type="button" className="patient-nav-link" disabled>
             <ShoppingBag size={19} />
             Mes commandes
-            <span className="patient-coming-soon">Bientôt</span>
+            <span className="patient-coming-soon">BientÃ´t</span>
           </button>
         </nav>
 
@@ -73,14 +73,14 @@ function EspacePatient() {
             onClick={gererDeconnexion}
           >
             <LogOut size={19} />
-            Déconnexion
+            DÃ©connexion
           </button>
         </div>
       </aside>
 
       {/* CONTENU PRINCIPAL */}
       <main className="patient-main">
-        {/* EN-TÊTE */}
+        {/* EN-TÃŠTE */}
         <header className="patient-header">
           <div>
             <p className="patient-breadcrumb">
@@ -106,13 +106,13 @@ function EspacePatient() {
           <div>
             <span className="patient-welcome-tag">
               <HeartPulse size={16} />
-              Votre santé, notre priorité
+              Votre santÃ©, notre prioritÃ©
             </span>
 
             <h2>Bonjour {utilisateur.nom || "et bienvenue"} !</h2>
 
             <p>
-              Retrouvez facilement les pharmacies et les médicaments dont vous
+              Retrouvez facilement les pharmacies et les mÃ©dicaments dont vous
               avez besoin.
             </p>
 
@@ -127,7 +127,7 @@ function EspacePatient() {
           </div>
         </section>
 
-        {/* ACCÈS RAPIDES */}
+        {/* ACCÃˆS RAPIDES */}
         <section className="patient-section">
           <div className="patient-section-heading">
             <div>
@@ -143,7 +143,7 @@ function EspacePatient() {
               </div>
 
               <h3>Pharmacies</h3>
-              <p>Consultez les pharmacies disponibles près de vous.</p>
+              <p>Consultez les pharmacies disponibles prÃ¨s de vous.</p>
 
               <span>
                 Explorer <ArrowRight size={16} />
@@ -155,8 +155,8 @@ function EspacePatient() {
                 <Pill size={25} />
               </div>
 
-              <h3>Médicaments</h3>
-              <p>Recherchez les médicaments et consultez le catalogue.</p>
+              <h3>MÃ©dicaments</h3>
+              <p>Recherchez les mÃ©dicaments et consultez le catalogue.</p>
 
               <span>
                 Explorer <ArrowRight size={16} />
@@ -174,7 +174,7 @@ function EspacePatient() {
               <h3>Mes ordonnances</h3>
 
               <p>
-                Envoyez vos ordonnances et suivez les réponses des pharmacies.
+                Envoyez vos ordonnances et suivez les rÃ©ponses des pharmacies.
               </p>
 
               <span>
@@ -188,9 +188,9 @@ function EspacePatient() {
               </div>
 
               <h3>Mes commandes</h3>
-              <p>Suivez vos demandes de réservation de médicaments.</p>
+              <p>Suivez vos demandes de rÃ©servation de mÃ©dicaments.</p>
 
-              <span className="service-status">Bientôt disponible</span>
+              <span className="service-status">BientÃ´t disponible</span>
             </div>
           </div>
         </section>
@@ -199,8 +199,8 @@ function EspacePatient() {
         <section className="patient-search-section">
           <div className="patient-search-content">
             <div>
-              <h2>Vous cherchez un médicament ?</h2>
-              <p>Accédez directement à notre catalogue de médicaments.</p>
+              <h2>Vous cherchez un mÃ©dicament ?</h2>
+              <p>AccÃ©dez directement Ã  notre catalogue de mÃ©dicaments.</p>
             </div>
 
             <Link to="/medicaments" className="patient-search-button">
@@ -211,7 +211,7 @@ function EspacePatient() {
         </section>
 
         <footer className="patient-footer">
-          © 2026 AIZON — Votre santé, à proximité.
+          Â© 2026 AIZON â€” Votre santÃ©, Ã  proximitÃ©.
         </footer>
       </main>
     </div>
@@ -219,3 +219,4 @@ function EspacePatient() {
 }
 
 export default EspacePatient;
+

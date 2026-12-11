@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { MapPin, Navigation } from "lucide-react";
 import "../Styles/Pharmacies.css";
 import { Link } from "react-router-dom";
@@ -13,14 +13,14 @@ function Pharmacies() {
   useEffect(() => {
     async function chargerPharmacies() {
       try {
-        const reponse = await fetch("http://localhost:5000/api/pharmacies");
+        const reponse = await fetch("https://aizon-backend.vercel.app/api/pharmacies");
         const donnees = await reponse.json();
 
         if (reponse.ok) {
           setPharmacies(donnees.pharmacies);
         }
       } catch (erreur) {
-        console.error("Erreur de récupération :", erreur);
+        console.error("Erreur de rÃ©cupÃ©ration :", erreur);
       }
     }
 
@@ -39,10 +39,10 @@ function Pharmacies() {
     <section className="pharmacies-section" id="pharmacies">
       <div className="pharmacies-heading">
         <div>
-          <p className="section-subtitle">À PROXIMITÉ DE VOUS</p>
-          <h2>Pharmacies à proximité</h2>
+          <p className="section-subtitle">Ã€ PROXIMITÃ‰ DE VOUS</p>
+          <h2>Pharmacies Ã  proximitÃ©</h2>
           <p className="section-description">
-            Trouvez rapidement une pharmacie près de votre position.
+            Trouvez rapidement une pharmacie prÃ¨s de votre position.
           </p>
         </div>
 
@@ -69,7 +69,7 @@ function Pharmacies() {
                     : "status-closed"
                 }
               >
-                {pharmacie.statut === "ouverte" ? "Ouverte" : "Fermée"}
+                {pharmacie.statut === "ouverte" ? "Ouverte" : "FermÃ©e"}
               </span>
 
               <h3>{pharmacie.nom}</h3>

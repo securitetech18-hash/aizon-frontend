@@ -1,4 +1,4 @@
-import { Plus } from "lucide-react";
+﻿import { Plus } from "lucide-react";
 import "../Styles/SplashScreen.css";
 
 function SplashScreen() {
@@ -12,7 +12,7 @@ function SplashScreen() {
 
         <h1>AIZON</h1>
 
-        <p>Votre santé, à proximité.</p>
+        <p>Votre santÃ©, Ã  proximitÃ©.</p>
 
         <div className="splash-loader"></div>
 

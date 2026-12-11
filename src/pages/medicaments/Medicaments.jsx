@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { useSearchParams } from "react-router-dom";
 
 import Navbar from "../../components/Navbar";
@@ -23,10 +23,10 @@ function Medicaments() {
           <div className="medicaments-hero-content">
             <span>CATALOGUE</span>
 
-            <h1>Découvrez nos médicaments</h1>
+            <h1>DÃ©couvrez nos mÃ©dicaments</h1>
 
             <p>
-              Retrouvez les informations sur les médicaments
+              Retrouvez les informations sur les mÃ©dicaments
               et recherchez facilement celui dont vous avez besoin.
             </p>
           </div>

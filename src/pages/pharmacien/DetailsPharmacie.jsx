@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 
 import { MapPin, Phone, Clock, ArrowLeft, Navigation } from "lucide-react";
@@ -21,7 +21,7 @@ function DetailsPharmacie() {
   const [chargement, setChargement] = useState(true);
   const [erreur, setErreur] = useState("");
 
-  // RÉCUPÉRER LES DÉTAILS DE LA PHARMACIE
+  // RÃ‰CUPÃ‰RER LES DÃ‰TAILS DE LA PHARMACIE
   useEffect(() => {
     async function chargerPharmacie() {
       try {
@@ -29,14 +29,14 @@ function DetailsPharmacie() {
         setErreur("");
 
         const reponse = await fetch(
-          `http://localhost:5000/api/pharmacies/${id}`,
+          `https://aizon-backend.vercel.app/api/pharmacies/${id}`,
         );
 
         const donnees = await reponse.json();
 
         if (!reponse.ok) {
           throw new Error(
-            donnees.message || "Impossible de récupérer cette pharmacie.",
+            donnees.message || "Impossible de rÃ©cupÃ©rer cette pharmacie.",
           );
         }
 
@@ -51,7 +51,7 @@ function DetailsPharmacie() {
     chargerPharmacie();
   }, [id]);
 
-  // AFFICHER L'IMAGE CORRESPONDANT À LA PHARMACIE
+  // AFFICHER L'IMAGE CORRESPONDANT Ã€ LA PHARMACIE
   function obtenirImage(nom) {
     const nomPharmacie = (nom || "").toLowerCase();
 
@@ -70,7 +70,7 @@ function DetailsPharmacie() {
     return cristal;
   }
 
-  // COORDONNÉES UTILISÉES DANS LA CARTE
+  // COORDONNÃ‰ES UTILISÃ‰ES DANS LA CARTE
   function obtenirCoordonnees(nom) {
     const nomPharmacie = (nom || "").toLowerCase();
 
@@ -127,7 +127,7 @@ function DetailsPharmacie() {
 
   const adresse =
     pharmacie.adresse ||
-    [pharmacie.quartier, pharmacie.ville, "Bénin"].filter(Boolean).join(", ");
+    [pharmacie.quartier, pharmacie.ville, "BÃ©nin"].filter(Boolean).join(", ");
 
   const statut = (pharmacie.statut || "").toLowerCase();
   const estOuverte = statut === "ouverte";
@@ -162,7 +162,7 @@ function DetailsPharmacie() {
             </div>
 
             <div className="details-card">
-              <h2>À propos de la pharmacie</h2>
+              <h2>Ã€ propos de la pharmacie</h2>
 
               <p>
                 Retrouvez toutes les informations utiles sur cette pharmacie et
@@ -179,7 +179,7 @@ function DetailsPharmacie() {
               <div className="opening-hours">
                 <div className="opening-hour">
                   <span>Horaires</span>
-                  <strong>Non renseignés</strong>
+                  <strong>Non renseignÃ©s</strong>
                 </div>
               </div>
             </div>
@@ -187,12 +187,12 @@ function DetailsPharmacie() {
             <div className="details-card">
               <h2>
                 <Phone size={19} />
-                Coordonnées
+                CoordonnÃ©es
               </h2>
 
               <p>{adresse}</p>
 
-              <p>Téléphone : {telephone || "Non renseigné"}</p>
+              <p>TÃ©lÃ©phone : {telephone || "Non renseignÃ©"}</p>
 
               {telephone && (
                 <a href={`tel:${telephone}`}>Appeler la pharmacie</a>
@@ -209,7 +209,7 @@ function DetailsPharmacie() {
                   estOuverte ? "pharmacy-status open" : "pharmacy-status closed"
                 }
               >
-                {estOuverte ? "Ouverte" : "Fermée"}
+                {estOuverte ? "Ouverte" : "FermÃ©e"}
               </span>
             </div>
 
@@ -249,7 +249,7 @@ function DetailsPharmacie() {
                   className="directions-link"
                 >
                   <Navigation size={17} />
-                  Voir l'itinéraire
+                  Voir l'itinÃ©raire
                 </a>
               )}
             </div>
@@ -263,3 +263,4 @@ function DetailsPharmacie() {
 }
 
 export default DetailsPharmacie;
+

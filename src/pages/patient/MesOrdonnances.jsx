@@ -1,4 +1,4 @@
-import { useEffect, useState, useCallback } from "react";
+﻿import { useEffect, useState, useCallback } from "react";
 import { useNavigate } from "react-router-dom";
 import imageCompression from "browser-image-compression";
 
@@ -17,34 +17,34 @@ import {
 
 import "../../Styles/MesOrdonnances.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://aizon-backend.vercel.app/api";
 
 function MesOrdonnances() {
   const navigate = useNavigate();
 
-  // États du formulaire
+  // Ã‰tats du formulaire
   const [formulaireOuvert, setFormulaireOuvert] = useState(false);
   const [photos, setPhotos] = useState([]);
   const [pharmacies, setPharmacies] = useState([]);
   const [pharmaciesSelectionnees, setPharmaciesSelectionnees] = useState([]);
   const [consentement, setConsentement] = useState(false);
 
-  // États de chargement et messages
+  // Ã‰tats de chargement et messages
   const [chargement, setChargement] = useState(false);
   const [chargementPhotos, setChargementPhotos] = useState(false);
   const [erreur, setErreur] = useState("");
   const [message, setMessage] = useState("");
 
-  // États de l'historique
+  // Ã‰tats de l'historique
   const [ordonnances, setOrdonnances] = useState([]);
   const [chargementHistorique, setChargementHistorique] = useState(true);
 
-  // Lire la réponse JSON du serveur
+  // Lire la rÃ©ponse JSON du serveur
   async function lireReponse(reponse) {
     try {
       return await reponse.json();
     } catch {
-      throw new Error("Le serveur a renvoyé une réponse invalide.");
+      throw new Error("Le serveur a renvoyÃ© une rÃ©ponse invalide.");
     }
   }
 
@@ -54,7 +54,7 @@ function MesOrdonnances() {
 
     if (!token) {
       throw new Error(
-        "Tu dois être connectée pour consulter tes ordonnances."
+        "Tu dois Ãªtre connectÃ©e pour consulter tes ordonnances."
       );
     }
 
@@ -71,14 +71,14 @@ function MesOrdonnances() {
 
     if (!reponse.ok) {
       throw new Error(
-        donnees.message || "Impossible de récupérer ton historique."
+        donnees.message || "Impossible de rÃ©cupÃ©rer ton historique."
       );
     }
 
     setOrdonnances(donnees.ordonnances || []);
   }, []);
 
-  // Charger les pharmacies et l'historique au démarrage
+  // Charger les pharmacies et l'historique au dÃ©marrage
   useEffect(() => {
     let actif = true;
 
@@ -88,7 +88,7 @@ function MesOrdonnances() {
         const donnees = await lireReponse(reponse);
 
         if (!reponse.ok) {
-          throw new Error("Impossible de récupérer les pharmacies.");
+          throw new Error("Impossible de rÃ©cupÃ©rer les pharmacies.");
         }
 
         if (actif) {
@@ -142,7 +142,7 @@ function MesOrdonnances() {
     try {
       for (const fichier of fichiers) {
         if (!fichier.type.startsWith("image/")) {
-          throw new Error("Sélectionne uniquement des images.");
+          throw new Error("SÃ©lectionne uniquement des images.");
         }
 
         const options = {
@@ -168,7 +168,7 @@ function MesOrdonnances() {
         ...nouvellesPhotos,
       ]);
     } catch (erreur) {
-      // Libérer les aperçus créés si une compression échoue
+      // LibÃ©rer les aperÃ§us crÃ©Ã©s si une compression Ã©choue
       nouvellesPhotos.forEach((photo) => {
         URL.revokeObjectURL(photo.apercu);
       });
@@ -195,7 +195,7 @@ function MesOrdonnances() {
     );
   }
 
-  // Sélectionner ou désélectionner une pharmacie
+  // SÃ©lectionner ou dÃ©sÃ©lectionner une pharmacie
   function gererPharmacie(id) {
     setPharmaciesSelectionnees((anciennes) =>
       anciennes.includes(id)
@@ -211,7 +211,7 @@ function MesOrdonnances() {
     setMessage("");
   }
 
-  // Envoyer réellement l'ordonnance au backend
+  // Envoyer rÃ©ellement l'ordonnance au backend
   async function gererEnvoi(e) {
     e.preventDefault();
 
@@ -235,7 +235,7 @@ function MesOrdonnances() {
 
     if (!consentement) {
       setErreur(
-        "Tu dois accepter le traitement de tes données de santé."
+        "Tu dois accepter le traitement de tes donnÃ©es de santÃ©."
       );
       return;
     }
@@ -243,7 +243,7 @@ function MesOrdonnances() {
     const token = localStorage.getItem("token");
 
     if (!token) {
-      setErreur("Tu dois être connectée pour envoyer une ordonnance.");
+      setErreur("Tu dois Ãªtre connectÃ©e pour envoyer une ordonnance.");
       return;
     }
 
@@ -257,7 +257,7 @@ function MesOrdonnances() {
         formulaire.append("photos", photo.fichier);
       });
 
-      // Ajouter les pharmacies sélectionnées
+      // Ajouter les pharmacies sÃ©lectionnÃ©es
       formulaire.append(
         "pharmaciesIds",
         JSON.stringify(pharmaciesSelectionnees)
@@ -284,15 +284,15 @@ function MesOrdonnances() {
       }
 
       setMessage(
-        donnees.message || "Ton ordonnance a été envoyée avec succès."
+        donnees.message || "Ton ordonnance a Ã©tÃ© envoyÃ©e avec succÃ¨s."
       );
 
-      // Libérer les aperçus avant de vider les photos
+      // LibÃ©rer les aperÃ§us avant de vider les photos
       photos.forEach((photo) => {
         URL.revokeObjectURL(photo.apercu);
       });
 
-      // Réinitialiser le formulaire
+      // RÃ©initialiser le formulaire
       setPhotos([]);
       setPharmaciesSelectionnees([]);
       setConsentement(false);
@@ -302,7 +302,7 @@ function MesOrdonnances() {
         await chargerHistorique();
       } catch {
         setErreur(
-          "Ordonnance envoyée, mais impossible d'actualiser l'historique."
+          "Ordonnance envoyÃ©e, mais impossible d'actualiser l'historique."
         );
       }
     } catch (erreur) {
@@ -343,7 +343,7 @@ function MesOrdonnances() {
   return (
     <div className="ordonnances-page">
 
-      {/* EN-TÊTE */}
+      {/* EN-TÃŠTE */}
       <header className="ordonnances-header">
         <button
           type="button"
@@ -358,7 +358,7 @@ function MesOrdonnances() {
 
         <p>
           Envoyez vos ordonnances aux pharmacies et suivez
-          leurs réponses depuis votre espace patient.
+          leurs rÃ©ponses depuis votre espace patient.
         </p>
       </header>
 
@@ -395,7 +395,7 @@ function MesOrdonnances() {
             <h2>Nouvelle ordonnance</h2>
 
             <p>
-              Complète les informations ci-dessous pour transmettre
+              ComplÃ¨te les informations ci-dessous pour transmettre
               ton ordonnance aux pharmacies.
             </p>
           </div>
@@ -410,7 +410,7 @@ function MesOrdonnances() {
 
               <p className="ordonnance-help">
                 Tu peux ajouter plusieurs photos. Elles seront
-                automatiquement compressées avant leur envoi.
+                automatiquement compressÃ©es avant leur envoi.
               </p>
 
               <label
@@ -448,7 +448,7 @@ function MesOrdonnances() {
                     >
                       <img
                         src={photo.apercu}
-                        alt="Aperçu de l'ordonnance"
+                        alt="AperÃ§u de l'ordonnance"
                       />
 
                       <button
@@ -466,7 +466,7 @@ function MesOrdonnances() {
               )}
 
               <p className="ordonnance-photo-count">
-                {photos.length} photo(s) sélectionnée(s) sur 10 maximum
+                {photos.length} photo(s) sÃ©lectionnÃ©e(s) sur 10 maximum
               </p>
             </div>
 
@@ -477,7 +477,7 @@ function MesOrdonnances() {
               </label>
 
               <p className="ordonnance-help">
-                Sélectionne une ou plusieurs pharmacies qui recevront
+                SÃ©lectionne une ou plusieurs pharmacies qui recevront
                 ton ordonnance.
               </p>
 
@@ -526,8 +526,8 @@ function MesOrdonnances() {
 
                 <span>
                   J'accepte que les photos de mon ordonnance et les
-                  informations de santé qu'elles contiennent soient
-                  transmises aux pharmacies que j'ai sélectionnées,
+                  informations de santÃ© qu'elles contiennent soient
+                  transmises aux pharmacies que j'ai sÃ©lectionnÃ©es,
                   afin qu'elles puissent traiter ma demande.
                 </span>
               </label>
@@ -573,7 +573,7 @@ function MesOrdonnances() {
         <div className="ordonnances-section-title">
           <div>
             <h2>Historique de mes demandes</h2>
-            <p>Retrouvez toutes vos ordonnances envoyées.</p>
+            <p>Retrouvez toutes vos ordonnances envoyÃ©es.</p>
           </div>
         </div>
 
@@ -591,14 +591,14 @@ function MesOrdonnances() {
             <h3>Aucune ordonnance pour le moment</h3>
 
             <p>
-              Vos ordonnances envoyées apparaîtront ici.
+              Vos ordonnances envoyÃ©es apparaÃ®tront ici.
               Vous pourrez suivre leur traitement et consulter
-              les réponses des pharmacies.
+              les rÃ©ponses des pharmacies.
             </p>
 
             <span>
               <Clock size={15} />
-              En attente de votre première demande
+              En attente de votre premiÃ¨re demande
             </span>
           </div>
         ) : (
@@ -617,7 +617,7 @@ function MesOrdonnances() {
                     <h3>Demande d'ordonnance</h3>
 
                     <p>
-                      Envoyée le {formaterDate(ordonnance.createdAt)}
+                      EnvoyÃ©e le {formaterDate(ordonnance.createdAt)}
                     </p>
                   </div>
                 </div>

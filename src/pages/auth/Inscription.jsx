@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import {
   User,
@@ -16,7 +16,7 @@ function Inscription() {
   const [afficherMotDePasse, setAfficherMotDePasse] = useState(false);
   const [afficherConfirmation, setAfficherConfirmation] = useState(false);
 
-  // Récupération des valeurs du formulaire
+  // RÃ©cupÃ©ration des valeurs du formulaire
   const [nom, setNom] = useState("");
   const [email, setEmail] = useState("");
   const [telephone, setTelephone] = useState("");
@@ -38,7 +38,7 @@ function Inscription() {
     setMessage("");
     setErreur("");
 
-    // Vérifier les mots de passe
+    // VÃ©rifier les mots de passe
     if (password !== confirmation) {
       setErreur("Les mots de passe ne correspondent pas.");
       return;
@@ -48,7 +48,7 @@ function Inscription() {
       setChargement(true);
 
       const reponse = await fetch(
-        "http://localhost:5000/api/auth/inscription",
+        "https://aizon-backend.vercel.app/api/auth/inscription",
         {
           method: "POST",
           headers: {
@@ -70,7 +70,7 @@ function Inscription() {
         return;
       }
 
-      setMessage("Compte créé avec succès !");
+      setMessage("Compte crÃ©Ã© avec succÃ¨s !");
 
       // Vider le formulaire
       setNom("");
@@ -79,7 +79,7 @@ function Inscription() {
       setPassword("");
       setConfirmation("");
 
-      // Rediriger vers la connexion après 1,5 seconde
+      // Rediriger vers la connexion aprÃ¨s 1,5 seconde
       setTimeout(() => {
         navigate("/connexion");
       }, 1500);
@@ -102,7 +102,7 @@ function Inscription() {
             AIZON
           </Link>
 
-          <h1>Créer un compte</h1>
+          <h1>CrÃ©er un compte</h1>
 
           <p className="inscription-description">
             Rejoignez AIZON et simplifiez votre recherche de pharmacies.
@@ -140,7 +140,7 @@ function Inscription() {
               />
             </div>
 
-            <label htmlFor="telephone">Numéro de téléphone</label>
+            <label htmlFor="telephone">NumÃ©ro de tÃ©lÃ©phone</label>
 
             <div className="inscription-input">
               <Phone size={19} />
@@ -161,7 +161,7 @@ function Inscription() {
               <input
                 type={afficherMotDePasse ? "text" : "password"}
                 id="password"
-                placeholder="Créer un mot de passe"
+                placeholder="CrÃ©er un mot de passe"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 required
@@ -220,7 +220,7 @@ function Inscription() {
               className="inscription-button"
               disabled={chargement}
             >
-              {chargement ? "Inscription en cours..." : "Créer mon compte"}
+              {chargement ? "Inscription en cours..." : "CrÃ©er mon compte"}
               {!chargement && <ArrowRight size={19} />}
             </button>
           </form>
@@ -232,12 +232,12 @@ function Inscription() {
           </div>
 
           <p className="connexion-link">
-            Vous avez déjà un compte ?
+            Vous avez dÃ©jÃ  un compte ?
             <Link to="/connexion"> Se connecter</Link>
           </p>
 
           <Link to="/" className="inscription-retour">
-            ← Retour à l'accueil
+            â† Retour Ã  l'accueil
           </Link>
 
         </div>

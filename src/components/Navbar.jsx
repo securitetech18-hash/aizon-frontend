@@ -1,4 +1,4 @@
-import { useState } from "react";
+﻿import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { Plus, Menu, X } from "lucide-react";
 import "../Styles/Navbar.css";
@@ -25,8 +25,8 @@ function Navbar() {
       <nav className="navbar-links">
         <NavLink to="/" end>Accueil</NavLink>
         <NavLink to="/pharmacies">Pharmacies</NavLink>
-        <NavLink to="/medicaments">Médicaments</NavLink>
-        <NavLink to="/apropos">À propos</NavLink>
+        <NavLink to="/medicaments">MÃ©dicaments</NavLink>
+        <NavLink to="/apropos">Ã€ propos</NavLink>
       </nav>
 
       {/* ACTIONS ORDINATEUR */}
@@ -63,11 +63,11 @@ function Navbar() {
           </NavLink>
 
           <NavLink to="/medicaments" onClick={fermerMenu}>
-            Médicaments
+            MÃ©dicaments
           </NavLink>
 
           <NavLink to="/apropos" onClick={fermerMenu}>
-            À propos
+            Ã€ propos
           </NavLink>
 
           <div className="mobile-menu-actions">

@@ -1,4 +1,4 @@
-import "../../Styles/CatalogueMedicaments.css";
+﻿import "../../Styles/CatalogueMedicaments.css";
 import { Link } from "react-router-dom";
 
 import paracetamol from "../../assets/medicaments/paracetamol.png";
@@ -11,45 +11,45 @@ import sirop from "../../assets/medicaments/sirop.png";
 const medicaments = [
   {
     id: 1,
-    nom: "Paracétamol 500 mg",
+    nom: "ParacÃ©tamol 500 mg",
     categorie: "Antalgique",
-    description: "Médicament utilisé pour soulager la douleur et la fièvre.",
+    description: "MÃ©dicament utilisÃ© pour soulager la douleur et la fiÃ¨vre.",
     image: paracetamol,
   },
   {
     id: 2,
     nom: "Amoxicilline 500 mg",
     categorie: "Antibiotique",
-    description: "Antibiotique indiqué dans certaines infections bactériennes.",
+    description: "Antibiotique indiquÃ© dans certaines infections bactÃ©riennes.",
     image: amoxicilline,
   },
   {
     id: 3,
     nom: "Vitamine C 1000 mg",
     categorie: "Vitamine",
-    description: "Complément alimentaire à base de vitamine C.",
+    description: "ComplÃ©ment alimentaire Ã  base de vitamine C.",
     image: vitamineC,
   },
   {
     id: 4,
-    nom: "Artéméther-Luméfantrine",
+    nom: "ArtÃ©mÃ©ther-LumÃ©fantrine",
     categorie: "Antipaludique",
     description:
-      "Association médicamenteuse utilisée dans le traitement du paludisme.",
+      "Association mÃ©dicamenteuse utilisÃ©e dans le traitement du paludisme.",
     image: antipaludique,
   },
   {
     id: 5,
-    nom: "Crème hydratante",
+    nom: "CrÃ¨me hydratante",
     categorie: "Dermatologie",
-    description: "Produit destiné à l'hydratation de la peau.",
+    description: "Produit destinÃ© Ã  l'hydratation de la peau.",
     image: creme,
   },
   {
     id: 6,
     nom: "Sirop contre la toux",
     categorie: "Antitussique",
-    description: "Produit destiné à soulager certains symptômes de la toux.",
+    description: "Produit destinÃ© Ã  soulager certains symptÃ´mes de la toux.",
     image: sirop,
   },
 ];
@@ -76,12 +76,12 @@ function CatalogueMedicaments({ recherche }) {
     <section className="catalogue-medicaments">
       <div className="catalogue-header">
         <div>
-          <span className="catalogue-label">NOTRE SÉLECTION</span>
+          <span className="catalogue-label">NOTRE SÃ‰LECTION</span>
 
-          <h2>Catalogue des médicaments</h2>
+          <h2>Catalogue des mÃ©dicaments</h2>
 
           <p>
-            Consultez les informations sur les différents médicaments.
+            Consultez les informations sur les diffÃ©rents mÃ©dicaments.
           </p>
         </div>
       </div>
@@ -108,16 +108,16 @@ function CatalogueMedicaments({ recherche }) {
                 to={`/medicaments/${medicament.id}`}
                 className="medicament-details-link"
               >
-                Voir les détails
+                Voir les dÃ©tails
               </Link>
             </article>
           ))}
         </div>
       ) : (
         <div className="catalogue-empty">
-          <h3>Aucun médicament trouvé</h3>
+          <h3>Aucun mÃ©dicament trouvÃ©</h3>
           <p>
-            Aucun médicament ne correspond à « {recherche} ».
+            Aucun mÃ©dicament ne correspond Ã  Â« {recherche} Â».
             Essayez un autre nom.
           </p>
         </div>

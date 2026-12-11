@@ -1,29 +1,29 @@
-import { Link } from "react-router-dom";
+﻿import { Link } from "react-router-dom";
 import "../../Styles/CategoriesMedicaments.css";
 
 const categories = [
   {
     id: 1,
     nom: "Antalgiques",
-    description: "Médicaments contre la douleur.",
+    description: "MÃ©dicaments contre la douleur.",
     filtre: "Antalgique",
   },
   {
     id: 2,
     nom: "Antibiotiques",
-    description: "Médicaments contre certaines infections bactériennes.",
+    description: "MÃ©dicaments contre certaines infections bactÃ©riennes.",
     filtre: "Antibiotique",
   },
   {
     id: 3,
     nom: "Vitamines",
-    description: "Vitamines et compléments alimentaires.",
+    description: "Vitamines et complÃ©ments alimentaires.",
     filtre: "Vitamine",
   },
   {
     id: 4,
     nom: "Antipaludiques",
-    description: "Médicaments utilisés contre le paludisme.",
+    description: "MÃ©dicaments utilisÃ©s contre le paludisme.",
     filtre: "Antipaludique",
   },
   {
@@ -35,7 +35,7 @@ const categories = [
   {
     id: 6,
     nom: "Antitussifs",
-    description: "Médicaments contre la toux.",
+    description: "MÃ©dicaments contre la toux.",
     filtre: "Antitussique",
   },
 ];
@@ -46,9 +46,9 @@ function CategoriesMedicaments() {
       <div className="categories-header">
         <div>
           <span className="categories-label">EXPLORER</span>
-          <h2>Parcourir par catégorie</h2>
+          <h2>Parcourir par catÃ©gorie</h2>
           <p>
-            Retrouvez plus facilement les médicaments selon leur catégorie.
+            Retrouvez plus facilement les mÃ©dicaments selon leur catÃ©gorie.
           </p>
         </div>
       </div>
